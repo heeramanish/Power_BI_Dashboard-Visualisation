@@ -4,7 +4,7 @@
 
 ![Dashboard Page 1](/Image/Image01.png)
 
-This is the main dashboard created which showcase some critical data at glance, data catured in this dashboard is: total job count, median salaries based on varioud parameters, and top job titles to give a yo a quick understanding of what's happening in the job market.
+This is the main dashboard created which showcase some critical data at glance, data catured in this dashboard is: total job count, median salaries based on varioud parameters, and top job titles to give a you a quick understanding of what's happening in the job market.
 
 ### Page 2: Job title Drill Through
 
